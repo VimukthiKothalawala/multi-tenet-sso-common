@@ -1,0 +1,24 @@
+{
+  "name": "@vimukthikothalawala/common",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared Drizzle table definitions for the `common` Postgres schema, reused by multi-tenet-sso-blog and multi-tenet-sso-lms.",
+  "main": "schema.ts",
+  "types": "schema.ts",
+  "scripts": {
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "peerDependencies": {
+    "drizzle-orm": "^0.45.2"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.10",
+    "drizzle-orm": "^0.45.2",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "postgres": "^3.4.9"
+  }
+}
